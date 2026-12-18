@@ -195,14 +195,6 @@ application.properties
 - Enable Dockerfile for containerization  
 - Add audit trail and logging  
 
----
-
-## 👨‍💻 Author
-
-GitHub: [[GitHub](https://github.com/Seif-Elsokary)]  
-LinkedIn: [[LinkedIn](https://www.linkedin.com/in/seif-elsokary-350233256/)]  
-
----
 
 ## ⭐️ Support
 
